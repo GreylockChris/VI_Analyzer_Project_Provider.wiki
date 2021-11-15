@@ -7,3 +7,4 @@ The VI Analyzer Project Provider is designed to make it easy to run VI Analyzer 
 # Installation
 
 You will be prompted to restart LabVIEW as part of the installation process. LabVIEW must be restarted following installation to make the Bookmark Project Provider available. 
+
