@@ -40,7 +40,7 @@ In addition, a small glyph will be displayed on the project item reflecting the 
 
 ![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/blob/Develop/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/image008.png)
 
-Video Example 
+# Video Example 
 
  
 
@@ -62,7 +62,7 @@ support@greylock-technology.com
 
  
 
-Appendix A: 3rd party content 
+# Appendix A: 3rd party content 
 
  
 
@@ -74,7 +74,7 @@ https://forums.ni.com/t5/VI-Analyzer-Enthusiasts/Wait-for-VI-Analyzer-Results-Wi
 
  
 
-Appendix B: System Requirements 
+# Appendix B: System Requirements 
 
  
 
