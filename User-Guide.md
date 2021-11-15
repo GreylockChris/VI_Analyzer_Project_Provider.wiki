@@ -18,3 +18,12 @@ To find out more about creating VI Analyzer CFG Files please refer to the VI Ana
 
 ![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/blob/main/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/image003.png)
 
+![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/blob/main/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/image004.png)
+
+Once one or more CFG files have been selected by this tool the right-click menu will modify itself to allow you to quickly select recently used files as well as choose a specific new file via a file dialog. 
+
+
+
+
+
+
