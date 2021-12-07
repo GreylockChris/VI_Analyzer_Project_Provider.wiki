@@ -1,6 +1,6 @@
 # VI Analyzer Project Provider for NI LabVIEW
 
-![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/tree/Develop/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/Analyze_Logo_Large.jpg)
+![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/blob/Develop/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/Analyze_Logo_Large.jpg)
 
 # Introduction
 
