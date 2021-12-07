@@ -1,5 +1,7 @@
 # VI Analyzer Project Provider for NI LabVIEW
 
+![](https://github.com/GreylockChris/VI_Analyzer_Project_Provider/tree/Develop/Greylock%20Technology/VI%20Analyzer%20Project%20Provider%20User%20Guide/VI%20Analyzer%20Project%20Provider%20User%20Guide.fld/Analyze_Logo_Large.jpg)
+
 # Introduction
 
 The VI Analyzer Project Provider is designed to make it easy to run VI Analyzer tests on one or more VIs from the LabVIEW Project window without having to launch the main VI Analyzer application. 
